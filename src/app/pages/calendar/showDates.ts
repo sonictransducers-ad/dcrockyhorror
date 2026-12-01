@@ -1170,7 +1170,7 @@ export const showDates: Dates = {
     location: 'Landmark Bethesda Row Cinema',
     locationLink:
       'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/',
-    ticketLink: 'https://booking.landmarktheatres.com/launch/ticketing/f21951d1-2e62-5179-8942-c44e658704f2'
+    ticketLink: 'https://booking.landmarktheatres.com/launch/ticketing/19702215-004c-51e0-9eae-36b77965d51d'
   },
   '121226': {
     date: new Date('December 12, 2026'),
