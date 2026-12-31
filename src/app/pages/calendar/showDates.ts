@@ -1180,4 +1180,172 @@ export const showDates: Dates = {
       'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/',
     ticketLink: 'https://booking.landmarktheatres.com/launch/ticketing/d0431cfd-559a-58b0-bf88-af3405c10f66'
   },
+  '01082027': {
+    date: new Date('January 8, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '01092027': {
+    date: new Date('January 9, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '02122027': {
+    date: new Date('February 12, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '02132027': {
+    date: new Date('February 13, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '03122027': {
+    date: new Date('March 12, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '03132027': {
+    date: new Date('March 13, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '04092027': {
+    date: new Date('April 9, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '04102027': {
+    date: new Date('April 10, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '05142027': {
+    date: new Date('May 14, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '05152027': {
+    date: new Date('May 15, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '06112027': {
+    date: new Date('June 11, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '06122027': {
+    date: new Date('June 12, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '07092027': {
+    date: new Date('July 9, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '07102027': {
+    date: new Date('July 10, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '08132027': {
+    date: new Date('August 13, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '08142027': {
+    date: new Date('August 14, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '09102027': {
+    date: new Date('September 10, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '09112027': {
+    date: new Date('September 11, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '10082027': {
+    date: new Date('October 8, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '10092027': {
+    date: new Date('October 9, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '11122027': {
+    date: new Date('November 12, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '11132027': {
+    date: new Date('November 13, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '12102027': {
+    date: new Date('December 10, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  },
+  '12112027': {
+    date: new Date('December 11, 2027'),
+    time: '10:30pm',
+    location: 'Landmark Bethesda Row Cinema',
+    locationLink:
+      'https://www.landmarktheatres.com/our-locations/x06c1-landmark-bethesda-row-cinema/'
+  }
 };
